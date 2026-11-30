@@ -465,25 +465,40 @@ document.addEventListener('DOMContentLoaded', () => {
   const contactForm = document.getElementById('contact-form');
   const formStatus = document.getElementById('form-status');
 
+  // Envío real a Netlify Forms (form-name="contacto"); Netlify avisa por correo a Eduardo
   if (contactForm && formStatus) {
+    const showStatus = (msg, type) => {
+      formStatus.textContent = msg;
+      formStatus.className = 'form-status ' + type;
+      formStatus.style.display = '';
+      formStatus.setAttribute('role', type === 'error' ? 'alert' : 'status');
+    };
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-
       const name = document.getElementById('name').value.trim();
       const email = document.getElementById('email').value.trim();
       const message = document.getElementById('message').value.trim();
-
       if (!name || !email || !message) {
-        formStatus.innerText = "Por favor, rellena los campos obligatorios (Nombre, Email y Mensaje).";
-        formStatus.className = "form-status error";
+        showStatus('Por favor, rellena los campos obligatorios: nombre, correo y mensaje.', 'error');
         return;
       }
-
-      formStatus.innerText = "¡Gracias por contactar con Casa del Ermitaño! Eduardo te responderá lo antes posible.";
-      formStatus.className = "form-status success";
-      contactForm.reset();
-
-      setTimeout(() => { formStatus.style.display = 'none'; }, 5000);
+      const btn = contactForm.querySelector('button[type="submit"]');
+      const btnText = btn ? btn.textContent : '';
+      if (btn) { btn.disabled = true; btn.textContent = 'Enviando…'; }
+      const body = new URLSearchParams(new FormData(contactForm)).toString();
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body })
+        .then((r) => {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          showStatus('¡Gracias, ' + name.split(' ')[0] + '! Tu mensaje le ha llegado a Eduardo y te responderá lo antes posible. Si es urgente, llama al 674 09 10 10.', 'success');
+          contactForm.reset();
+        })
+        .catch(() => {
+          showStatus('No se ha podido enviar el mensaje. Prueba de nuevo o escribe por WhatsApp o al 674 09 10 10.', 'error');
+        })
+        .finally(() => {
+          if (btn) { btn.disabled = false; btn.textContent = btnText; }
+          formStatus.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
     });
   }
 
@@ -569,4 +584,26 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.remove();
     });
   });
+})();
+
+/* Mapa del pie: Google Maps solo se carga al pulsar, para no meter cookies de Google a todos los visitantes */
+(function(){
+  document.querySelectorAll('.map-load').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = document.createElement('iframe');
+      f.src = btn.getAttribute('data-map-src');
+      f.title = btn.getAttribute('data-map-title') || 'Mapa de Google Maps';
+      f.width = '100%';
+      f.height = '320';
+      f.setAttribute('allowfullscreen', '');
+      f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      btn.replaceWith(f);
+    });
+  });
+})();
+
+/* Textos legales: en móvil el índice empieza plegado */
+(function(){
+  var d = document.querySelector('.legal-toc details');
+  if (d && window.matchMedia('(max-width: 900px)').matches) d.open = false;
 })();

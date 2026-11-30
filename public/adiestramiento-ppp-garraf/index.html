@@ -13,9 +13,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#5a3a10">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 
   <!-- Schema: LocalBusiness -->
@@ -568,14 +567,18 @@
 
       <div class="contact-form-card">
         <div id="form-status" class="form-status"></div>
-        <form id="contact-form">
+        <form id="contact-form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contacto">
+          <input type="hidden" name="pagina" value="/adiestramiento-ppp-garraf/">
+          <p class="form-hp" aria-hidden="true"><label>No rellenes este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <div class="form-grid">
-            <div class="form-group"><label for="name">Nombre *</label><input type="text" id="name" class="form-control" placeholder="Tu nombre" required></div>
-            <div class="form-group"><label for="email">Correo *</label><input type="email" id="email" class="form-control" placeholder="tuemail@correo.com" required></div>
-            <div class="form-group"><label for="phone">Teléfono</label><input type="tel" id="phone" class="form-control" placeholder="600 000 000"></div>
-            <div class="form-group"><label for="dog-breed">Raza del perro</label><input type="text" id="dog-breed" class="form-control" placeholder="Ej: American Staffordshire / 2 años"></div>
-            <div class="form-group full-width"><label for="message">¿Licencia o manejo? *</label><textarea id="message" class="form-control" placeholder="Cuéntame si te preocupa el papeleo (licencia, seguro), el control en el paseo, la reactividad..." required></textarea></div>
+            <div class="form-group"><label for="name">Nombre *</label><input type="text" id="name" name="nombre" autocomplete="name" class="form-control" placeholder="Tu nombre" required></div>
+            <div class="form-group"><label for="email">Correo *</label><input type="email" id="email" name="email" autocomplete="email" class="form-control" placeholder="tuemail@correo.com" required></div>
+            <div class="form-group"><label for="phone">Teléfono</label><input type="tel" id="phone" name="telefono" autocomplete="tel" class="form-control" placeholder="600 000 000"></div>
+            <div class="form-group"><label for="dog-breed">Raza del perro</label><input type="text" id="dog-breed" name="perro" class="form-control" placeholder="Ej: American Staffordshire / 2 años"></div>
+            <div class="form-group full-width"><label for="message">¿Licencia o manejo? *</label><textarea id="message" name="mensaje" class="form-control" placeholder="Cuéntame si te preocupa el papeleo (licencia, seguro), el control en el paseo, la reactividad..." required></textarea></div>
           </div>
+          <p class="form-privacy">Tus datos los trata Eduardo Mangas Bruguera solo para responder a tu consulta; no se ceden a nadie. Puedes acceder a ellos, rectificarlos o pedir que se borren escribiendo a edmanbru123@gmail.com. Más información en la <a href="/politica-de-privacidad/">política de privacidad</a>.</p>
           <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar y que me llame Eduardo</button>
         </form>
       </div>
@@ -588,7 +591,7 @@
   <footer class="footer">
     <div class="container footer-map">
       <div class="map-embed">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d150000!2d1.85!3d41.30!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22c0053d312d50cd%3A0x45c750004d219355!2sCriadero%20Casa%20del%20Ermita%C3%B1o%2C%20Adiestramiento%20%26%20Psicolog%C3%ADa%20Canina!5e0!3m2!1ses!2ses!4v1789599658880!5m2!1ses!2ses" width="100%" height="320" loading="lazy" allowfullscreen="" referrerpolicy="strict-origin-when-cross-origin" title="Ficha de Casa del Ermitaño en Google Maps: zona de servicio y reseñas"></iframe>
+        <button type="button" class="map-load" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d150000!2d1.85!3d41.30!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x22c0053d312d50cd%3A0x45c750004d219355!2sCriadero%20Casa%20del%20Ermita%C3%B1o%2C%20Adiestramiento%20%26%20Psicolog%C3%ADa%20Canina!5e0!3m2!1ses!2ses!4v1789599658880!5m2!1ses!2ses" data-map-title="Ficha de Casa del Ermitaño en Google Maps: zona de servicio y reseñas"><span class="map-load-pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></span><span class="map-load-title">Ver la zona de servicio en el mapa</span><span class="map-load-note">Al pulsar se carga Google Maps, que puede usar sus propias cookies (más información en la política de cookies).</span></button>
       </div>
       <p class="map-link"><a href="https://maps.google.com/?cid=5028075471206716245" target="_blank" rel="noopener noreferrer">Ver la ficha de Casa del Ermitaño en Google: reseñas y fotos →</a></p>
     </div>
@@ -617,6 +620,9 @@
           <a href="https://www.linkedin.com/in/eduardo-mangas-8ba68452" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn de Eduardo Mangas" title="LinkedIn"><svg viewBox="0 0 448 512" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
         </li>
       </ul>
+    </div>
+    <div class="container">
+      <nav class="footer-legal" aria-label="Textos legales"><a href="/aviso-legal/">Aviso legal</a><span class="sep" aria-hidden="true">·</span><a href="/politica-de-privacidad/">Política de privacidad</a><span class="sep" aria-hidden="true">·</span><a href="/politica-de-cookies/">Política de cookies</a></nav>
     </div>
   </footer>
 
