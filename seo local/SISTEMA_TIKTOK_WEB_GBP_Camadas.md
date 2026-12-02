@@ -557,6 +557,24 @@ espaldas/lejos).
 >
 > Por eso, antes de etiquetar a un perro como agresivo, Eduardo descarta siempre que le duela algo. Modificación de conducta a domicilio en Sitges y el Garraf: en la web tienes el caso completo en vídeo.
 
+### 33. Vídeo: los cachorros de Waka Waka y Billy con dos meses (Mié 2 dic) — vídeo de WhatsApp de Eduardo del 2 dic
+**Qué es:** vídeo de 1:14 (576×1024): los cachorros juegan en casa con un chico (sale su cara todo el vídeo;
+el usuario decidió el 2 dic publicarlo entero, autorizado por Eduardo) mientras Eduardo cuenta: dos meses,
+completamente socializados, dos vacunas, microchip, inscritos en la RSCE con pedigrí, padres con test de ADN;
+«hay dos machitos y una hembrita». Dice que el último vídeo fue a las tres semanas → es la camada de Waka Waka.
+En la web: entrada `#diario-2026-12-02` (vídeo entero + BlogPosting/VideoObject). Para Google: corte 5,0-33,3 s
+(de «Aquí tenemos a nuestros cachorritos» a «súper bien hechas»), 720×1280, 5,5 MB. Sin precio ni venta.
+**Vídeo:** `media_gbp/gbp-video-camada-waka-waka-2-meses-2026-12-02.mp4` → (1) Fotos → Vídeos y (2) publicación.
+**Foto alternativa:** `media_gbp/gbp-post-camada-waka-waka-2-meses-2026-12-02.jpg`.
+**Tipo:** Novedad. **Botón:** Más información.
+**Enlace:** `https://criaderocasadelermitano.es/criadero-chihuahua-barcelona/?utm_source=google&utm_medium=gbp&utm_campaign=camadas-2026&utm_content=camada-2-meses#diario-2026-12-02`
+
+> Dos meses ya. «Aquí tenemos a nuestros cachorritos, que ya han cumplido dos meses»: así presenta Eduardo a la camada de Waka Waka y Billy, jugando en casa entre mantas y juguetes.
+>
+> Están completamente socializados, con un carácter y una estructura preciosos. Ya tienen sus dos vacunas y el microchip, están inscritos en la Real Sociedad Canina de España con su pedigrí y los padres tienen su test de ADN. «Como hacemos nosotros todas las cosas: súper bien hechas.»
+>
+> En la web tienes el vídeo completo y el diario de la camada desde el primer día.
+
 ### 7. Cómo criamos (Vie 16 oct)
 > ¿Cómo se crían los cachorros en Casa del Ermitaño? Desde que nacen hasta el destete viven en nuestra
 > habitación, con su madre, con niños y adultos alrededor. No hay jaulas: huimos de ese tipo de cría.
