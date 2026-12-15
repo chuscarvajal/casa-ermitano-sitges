@@ -575,6 +575,33 @@ En la web: entrada `#diario-2026-12-02` (vídeo entero + BlogPosting/VideoObject
 >
 > En la web tienes el vídeo completo y el diario de la camada desde el primer día.
 
+### 34. Vídeo: carácter seguro, social y dulce, y líneas sanas (Mar 15 dic) — vídeo de WhatsApp de Eduardo del 13 dic
+**Qué es:** vídeo de 1:39 (576×1024): una visita (gorra NY, barba; se le ve la cara a ratos; el usuario decidió
+el 15 dic publicarlo entero) se sienta en el suelo y toda la manada de Chihuahuas sale a saludarle, mientras
+Eduardo explica que el carácter y la salud se seleccionan desde padres, abuelos y bisabuelos (criptorquidia,
+soplos, luxación de rótula, fontanelas abiertas, hidrocefalia). Eduardo pidió subirlo a la web «que será bastante
+importante» y a redes con su texto. En la web: bloque destacado `#caracter-lineas-sanas` justo tras la portada
+del criadero (vídeo entero) + entrada `#diario-2026-12-13` (miniatura que enlaza al bloque) + BlogPosting/VideoObject.
+**Reel para redes** (lo sube Eduardo): `media/reel-caracter-lineas-sanas-2026-12-13.mp4`, 1:28, 1080×1920: gancho
+«Así reciben mis Chihuahuas a alguien que no conocen», sin silencios, zoom alterno en los cortes, subtítulos
+palabra a palabra, cierre con logo y web. Quitados: «los refriados» (no se entiende) y «Dicho esto, me he salido
+un poco del tema». Script: `reel.py` en el scratchpad de la sesión (no se conserva).
+**Vídeo Google:** `media_gbp/gbp-video-caracter-lineas-sanas-2026-12-13.mp4` (primeros 26 s del reel, hasta
+«se hereda», + cierre; 29,4 s, 720×1280, 6,6 MB) → (1) Fotos → Vídeos y (2) publicación.
+**Foto alternativa:** `media_gbp/gbp-post-caracter-lineas-sanas-2026-12-13.jpg`.
+**Tipo:** Novedad. **Botón:** Más información.
+**Enlace:** `https://criaderocasadelermitano.es/criadero-chihuahua-barcelona/?utm_source=google&utm_medium=gbp&utm_campaign=camadas-2026&utm_content=caracter-lineas-sanas#caracter-lineas-sanas`
+
+> La importancia de seleccionar el carácter seguro, social y dulce del Chihuahua. Y, por encima de todo, criar con líneas sanas, para que no se transmitan patologías indeseables que en el futuro sean gastos, disgustos y mucho sufrimiento.
+>
+> En el vídeo, una visita llega a casa a conocer a los cachorros y toda la manada sale a recibirle como si fuera su dueño: ninguno se esconde, ninguno se retrae, ninguno le gruñe ni le ladra.
+>
+> Ese carácter se selecciona desde los padres, los abuelos y los bisabuelos. Y del mismo modo se evitan patologías hereditarias como la criptorquidia, los soplos de corazón, la luxación de rótula, las fontanelas abiertas o la hidrocefalia.
+>
+> «La gente viene a tu casa a depositar toda su confianza, y el criador tiene que responder con la misma lealtad y claridad que lo hacen los perros.» Eduardo Mangas
+>
+> En la web tienes el vídeo completo.
+
 ### 7. Cómo criamos (Vie 16 oct)
 > ¿Cómo se crían los cachorros en Casa del Ermitaño? Desde que nacen hasta el destete viven en nuestra
 > habitación, con su madre, con niños y adultos alrededor. No hay jaulas: huimos de ese tipo de cría.
