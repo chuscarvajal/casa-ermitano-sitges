@@ -2906,3 +2906,105 @@ textarea.form-control { min-height: 120px; resize: vertical; }
 .map-load:hover .map-load-pin { transform: translateY(-4px) scale(1.04); }
 .map-load:focus-visible { outline: 3px solid var(--color-accent); outline-offset: -3px; }
 .map-load:active .map-load-pin { transform: scale(0.96); }
+
+
+/* ===== Carácter y líneas sanas: vídeo destacado de Eduardo (dic 2026) ===== */
+.caracter {
+  padding: 5rem 0;
+  background-color: var(--bg-primary);
+}
+.caracter .about-reel {
+  margin-top: 0;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  align-items: start;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.caracter .about-reel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-secondary), var(--color-primary));
+}
+.caracter .about-reel video { position: sticky; top: 96px; }
+.caracter h2 {
+  font-family: var(--font-title);
+  font-size: clamp(1.6rem, 3.4vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+.caracter .about-reel-body p.caracter-lead {
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+.caracter-ills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.caracter-ills li {
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-full);
+  background-color: rgba(var(--color-primary-rgb), 0.08);
+  border: 1px solid rgba(var(--color-primary-rgb), 0.16);
+  color: var(--text-primary);
+}
+.caracter-quote {
+  margin: 0.5rem 0;
+  padding: 1.1rem 1.35rem;
+  background-color: var(--bg-secondary);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-md);
+}
+.caracter .about-reel-body .caracter-quote p {
+  color: var(--text-primary);
+  font-style: italic;
+  line-height: 1.7;
+}
+.caracter-quote cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.caracter-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.25rem; }
+
+/* Miniatura con enlace al vídeo destacado, en el diario */
+.tl-media-link { position: relative; display: block; border-radius: var(--radius-md); }
+.tl-media-link img { aspect-ratio: 9 / 16; max-height: 420px; object-fit: cover; }
+.tl-play {
+  position: absolute;
+  left: 50%;
+  bottom: 1rem;
+  transform: translateX(-50%);
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
+  background-color: rgba(26, 18, 8, 0.78);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.tl-media-link:hover .tl-play { transform: translateX(-50%) scale(1.06); }
+.tl-media-link:active .tl-play { transform: translateX(-50%) scale(0.97); }
+.tl-media-link:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+
+@media (max-width: 768px) {
+  .caracter { padding: 3.5rem 0; }
+  .caracter .about-reel { grid-template-columns: 1fr; }
+  .caracter .about-reel video { position: static; }
+  .caracter-actions .btn { width: 100%; justify-content: center; text-align: center; }
+}
